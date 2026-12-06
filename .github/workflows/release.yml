@@ -19,6 +19,13 @@ jobs:
       - name: Check the file
         run: sha256sum -c SHA256SUMS
       - name: Publish the release
-        run: gh release create "v${{ inputs.version }}" VoiceFX.apk --target main --title "Voice FX ${{ inputs.version }}" --notes-file NOTES.md
+        run: |
+          # Running a version again replaces its app file and notes.
+          if gh release view "v${{ inputs.version }}" >/dev/null 2>&1; then
+            gh release upload "v${{ inputs.version }}" VoiceFX.apk --clobber
+            gh release edit "v${{ inputs.version }}" --notes-file NOTES.md
+          else
+            gh release create "v${{ inputs.version }}" VoiceFX.apk --target main --title "Voice FX ${{ inputs.version }}" --notes-file NOTES.md
+          fi
         env:
           GH_TOKEN: ${{ github.token }}
