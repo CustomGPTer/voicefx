@@ -12,15 +12,36 @@
 
 Voice FX records or imports a voice and changes it: robots, giants, choirs, cathedrals, radios and more. Chain up to 8 effects, hear it live through headphones, edit and clean up the clip, then export to WAV, M4A, Opus, FLAC or back onto a video.
 
-- 50 ready-made voices, from robots and aliens to giants, chipmunks, choirs and radios
-- 27 effects with full control: pitch and formant, auto-tune, harmony, vocoder, reverb, echo, chorus, flanger, phaser, distortion and more
-- Chain up to 8 effects, and hold to hear your original voice at any time
-- Live monitor through headphones, a full editor, noise reduction and offline text to speech
-- Import sound or video, then export to WAV, M4A, Opus or FLAC, or back onto the video
-- Set any clip as a ringtone, notification or alarm sound
-- No internet permission, no adverts, no tracking
+### Voices and effects
 
-> **Please read before you download:** Some uses of Voice FX can break the law. [What the law says](https://torusapps.com/law/#voicefx).
+- **50 ready-made voices:** Voices, Characters, Places, Radio and Phone, Music and Creative: deep, helium, robot, alien, monster, ghost, cathedral, cave, walkie-talkie, choir, vocoder, 8-bit and many more.
+- **27 adjustable effects:** Pitch and formant, harmony and choir, auto-tune, robot, whisper, vocoder, reverb, echo, chorus, flanger, phaser, tremolo, vibrato, distortion, bitcrusher, ring modulator, filter, equaliser, compressor, noise gate, stutter, stereo width, speed, tempo and reverse.
+- **Chain up to 8:** Stack effects in any order, switch each one on or off, and fine-tune every setting while it plays.
+- **Your own presets:** Save any chain as your own voice and find it under My presets.
+- **Hold to compare:** Hold one button to hear your original voice, let go to hear the effect.
+
+### Record and import
+
+- **Studio or clean recording:** Studio keeps your voice exactly as it is. Clean uses the phone's own noise and echo control.
+- **Live monitor:** With headphones on, hear your changed voice as you speak.
+- **Import anything:** Voice notes, music and video files, or share them to Voice FX from another app.
+- **Type to speak:** Type some words and your phone's offline voices read them out, ready for effects.
+- **Recording keeps going:** Record with the screen off, and stop and save from the notification.
+
+### Edit and export
+
+- **A proper editor:** Trim, cut, fade in and out, louder or quieter, normalise, shorten long pauses and clean up background noise, with undo.
+- **Your original is kept:** Edits are made to a copy. Revert to your first recording at any time.
+- **Four formats:** WAV, M4A, Opus and FLAC, with quality choices and an even-out-loudness option.
+- **Back onto the video:** Change the voice in a video and export the video with the new sound.
+- **Phone sounds:** Set any clip as your ringtone, notification or alarm in one tap.
+
+### Made to enjoy
+
+- **Visualiser:** A full-screen picture of your sound that moves with every word. Swipe to change voice.
+- **A library with folders:** Folders, favourites, search and sort, with a waveform on every clip.
+- **Dark and light:** Follows your phone, or pick one. Big, clear controls on phones and tablets.
+- **Shortcuts:** Hold the app icon to jump straight to Record, Type to speak or Import.
 
 ## Download the Voice FX APK
 
