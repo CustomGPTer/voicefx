@@ -43,6 +43,8 @@ Voice FX records or imports a voice and changes it: robots, giants, choirs, cath
 - **Dark and light:** Follows your phone, or pick one. Big, clear controls on phones and tablets.
 - **Shortcuts:** Hold the app icon to jump straight to Record, Type to speak or Import.
 
+> **Please read before you download:** Some uses of Voice FX can break the law. [What the law says](https://torusapps.com/law/#voicefx).
+
 ## Download the Voice FX APK
 
 - **Official download:** [torusapps.com/voicefx](https://torusapps.com/voicefx/), where you confirm you have read the note above before the APK downloads.
